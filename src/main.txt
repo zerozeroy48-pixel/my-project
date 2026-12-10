@@ -3,3 +3,6 @@
 Код 3
 Код 4
 Код 5
+function add_note(title, text) {
+  // создаёт новую заметку
+}
